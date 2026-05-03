@@ -16,9 +16,6 @@ Gas-oriented WETH-style wrapper in Vyper: send **native ETH** onchain to mint ER
 | Path | Description |
 |------|-------------|
 | [`src/erc20.vy`](src/erc20.vy) | Main implementation: IERC20, IERC20Detailed, IERC20Permit, IERC5267; payable `mint` and receive (`__default__`); `burn` / `burnForm`; `transfer` / `approve` / `transferFrom`; `permit`, `nonces`, `DOMAIN_SEPARATOR`; metadata **Permit WETH** / **pWETH**, **18** decimals |
-| [`script/deploy.py`](script/deploy.py) | Deploy entry (`erc20.deploy()`) |
-| [`moccasin.toml`](moccasin.toml) | Moccasin project config (snekmate dependency, networks) |
-| [`tests/conftest.py`](tests/conftest.py), [`tests/test_erc20.py`](tests/test_erc20.py) | Titanoboa test fixtures and suite |
 
 **Standards:** [EIP-20](https://eips.ethereum.org/EIPS/eip-20), [EIP-2612](https://eips.ethereum.org/EIPS/eip-2612), [EIP-5267](https://eips.ethereum.org/EIPS/eip-5267), [EIP-712](https://eips.ethereum.org/EIPS/eip-712).
 
